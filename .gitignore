@@ -1,0 +1,10 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Packaged skill files (keep source SKILL.md in repo, not the zipped .skill)
+*.skill
